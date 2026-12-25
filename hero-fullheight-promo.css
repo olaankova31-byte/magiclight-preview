@@ -1,0 +1,52 @@
+/* Approved full-window first screen; preserve hero artwork and composition. */
+.hero .hero-stage{
+ height:max(640px,100svh);
+ height:max(640px,100dvh);
+ min-height:0;
+}
+.hero .glass{
+ width:clamp(182px,14vw,224px);
+ padding:17px 18px 16px;
+ background:linear-gradient(145deg,rgba(13,28,51,.88),rgba(22,31,43,.73));
+ border:1px solid rgba(232,214,177,.29);
+ border-radius:17px;
+ box-shadow:0 12px 30px #07102130;
+ backdrop-filter:blur(10px);
+ text-align:left;
+}
+.hero .glass h2{
+ font:600 17px/1.2 Manrope,Arial,sans-serif;
+ letter-spacing:-.025em;
+ color:#fff;
+ margin:0 0 11px;
+ text-shadow:none;
+}
+.hero .glass h2 br{display:initial}
+.hero .glass a{
+ display:inline-flex;align-items:center;justify-content:center;white-space:nowrap;max-width:100%;
+ font:650 11px/1.25 Manrope,Arial,sans-serif;
+ padding:8px 11px;border:1px solid rgba(242,218,180,.46);border-radius:999px;
+ color:#f5e1bc;background:#e6c99c12;text-decoration:none;text-shadow:none;
+ transition:background .3s ease,color .3s ease;
+}
+.hero .glass a:is(:hover,:focus-visible){background:#e9cfaa;color:#28231f;border-color:#e9cfaa}
+.hero .glass a:focus-visible{outline:2px solid #d6a96a;outline-offset:3px}
+@media(min-width:781px) and (max-width:1120px){
+ .hero .glass{width:182px;padding:13px 14px}
+ .hero .glass h2{font-size:15px}
+}
+@media(max-width:780px){
+ .hero .hero-stage{height:max(690px,100svh);height:max(690px,100dvh);min-height:0}
+ .hero .glass{top:142px;width:auto;max-width:calc(100% - 36px);padding:10px 11px;border-radius:13px;background:linear-gradient(145deg,rgba(13,28,51,.90),rgba(22,31,43,.78));text-align:left}
+ .hero .glass h2{font-size:13px;margin:0 0 7px}
+ .hero .glass a{font-size:10px;padding:6px 8px}
+}
+@media(max-width:360px){.hero .glass{top:134px}}
+@media(prefers-reduced-motion:reduce){.hero .glass a{transition:none}}
+/* Move the approved promo to the low-right of the hero. */
+.hero .glass{top:auto;bottom:50px}
+@media(max-width:780px){
+ .hero .glass{top:auto;bottom:20px}
+ .hero .hero-cta{bottom:132px}
+ .hero h1{bottom:195px}
+}

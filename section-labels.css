@@ -1,0 +1,19 @@
+/* Approved common section labels: 03 / Этапы is the visual reference. */
+body .ml-eyebrow,#prices .ml-eyebrow,#details.cost-a .ml-eyebrow,#process.steps-a .ml-eyebrow{
+ display:flex;align-items:center;justify-content:flex-start;gap:12px;
+ font:650 11px/1.53 Manrope,Arial,sans-serif;letter-spacing:.13em;text-transform:uppercase;
+ color:#625b50;border-bottom:1px solid #d8d2c8;padding:0 0 14px;text-align:left;
+}
+body .ml-eyebrow::before,#prices .ml-eyebrow::before,#details.cost-a .ml-eyebrow::before,#process.steps-a .ml-eyebrow::before{
+ content:"";display:block;width:8px;height:8px;flex:0 0 8px;background:#a8753c;border-radius:50%;
+}
+body .ml-eyebrow>span:first-child,#prices .ml-eyebrow>span:first-child,#details.cost-a .ml-eyebrow>span:first-child,#process.steps-a .ml-eyebrow>span:first-child{
+ color:#8e6034;font:inherit;letter-spacing:inherit;padding:0;
+}
+#prices .ml-eyebrow{width:min(1120px,91vw);position:relative;left:50%;transform:translateX(-50%);margin:0 0 34px}
+body .quote .ml-eyebrow{margin-bottom:20px}
+body .ml-eyebrow.ml-dark{color:#e1d7c8;border-bottom-color:#ffffff38}
+body .ml-eyebrow.ml-dark::before{background:#d1a26d}
+body .ml-eyebrow.ml-dark>span:first-child{color:#d8aa75}
+body .ml-footer{margin-bottom:16px}
+@media(max-width:780px){#prices .ml-eyebrow{width:100%;margin-bottom:26px}}

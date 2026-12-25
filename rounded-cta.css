@@ -1,0 +1,36 @@
+/* Approved rounded CTA refinement. No geometry changes outside button radii. */
+body a.btn.btn,body .header a.call,#process.steps-a a.a-btn {
+  --ml-base:#29231e; --ml-fill:#725437; --ml-ink:#fff;
+  border-radius:999px;
+  background-color:var(--ml-base);
+  background-image:linear-gradient(90deg,var(--ml-fill) 0%,var(--ml-fill) 76%,transparent 100%);
+  background-repeat:no-repeat;
+  background-position:left center;
+  background-size:0% 100%;
+  color:var(--ml-ink);
+  transition:background-size .62s cubic-bezier(.22,.75,.22,1),border-color .4s ease,color .25s ease;
+}
+body a.btn.outline{--ml-base:transparent;--ml-fill:#ede1cb;--ml-ink:#29231e}
+body .card-bottom a.btn{--ml-base:#29231e;--ml-fill:#725437;--ml-ink:#fff}
+body .hero-cta a.btn,body .quote a.btn,body .header a.call{--ml-base:#fff;--ml-fill:#e9cfaa;--ml-ink:#28231f}
+#process.steps-a a.a-btn{--ml-base:transparent;--ml-fill:#eee1cc;--ml-ink:#44372a}
+body #works a.btn.outline{--ml-base:transparent;--ml-fill:#725437;--ml-ink:#fff}
+body a.btn.btn:is(:hover,:focus-visible),body .header a.call:is(:hover,:focus-visible),#process.steps-a a.a-btn:is(:hover,:focus-visible) {
+  background-color:var(--ml-base);
+  background-image:linear-gradient(90deg,var(--ml-fill) 0%,var(--ml-fill) 76%,transparent 100%);
+  background-repeat:no-repeat;
+  background-position:left center;
+  background-size:135% 100%;
+  color:var(--ml-ink);
+  border-radius:999px;
+}
+body a.btn.outline:is(:hover,:focus-visible){border-color:#bfa987}
+body .hero-cta a.btn:is(:hover,:focus-visible),body .quote a.btn:is(:hover,:focus-visible){border-color:#e9cfaa}
+body #works a.btn.outline:is(:hover,:focus-visible){color:#fff;border-color:#bfa987;background-color:transparent;background-image:linear-gradient(90deg,var(--ml-fill) 0%,var(--ml-fill) 76%,transparent 100%);background-repeat:no-repeat;background-position:left center;background-size:135% 100%}
+body a.btn.btn:focus-visible,body .header a.call:focus-visible,#process.steps-a a.a-btn:focus-visible {outline:2px solid #d6a96a;outline-offset:3px}
+@media (max-width:780px){
+ body .header a.call{--ml-base:transparent;--ml-fill:#ffffff26;--ml-ink:#fff}
+}
+@media (prefers-reduced-motion:reduce){
+ body a.btn.btn,body .header a.call,#process.steps-a a.a-btn{transition:none!important}
+}

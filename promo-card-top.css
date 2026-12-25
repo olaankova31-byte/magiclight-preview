@@ -1,0 +1,33 @@
+/* Separate top-position promo study, preserving current hero. */
+.hero .glass.promo-top{
+ top:110px;bottom:auto;right:var(--gutter);left:auto;
+ width:246px;max-width:none;padding:9px;
+ display:grid;grid-template-columns:78px minmax(0,1fr);gap:11px;align-items:stretch;
+ border:1px solid #fff9;border-radius:13px;
+ background:#faf8f3;color:#2d261d;box-shadow:0 12px 30px #07102140;
+ backdrop-filter:none;text-align:left;
+}
+.hero .glass.promo-top img{display:block;width:78px;height:78px;aspect-ratio:1;object-fit:cover;border-radius:7px;filter:none}
+.hero .promo-top-copy{min-width:0;display:flex;flex-direction:column;justify-content:space-between;padding:3px 4px 2px 0}
+.hero .glass.promo-top h2{margin:0;color:#28231f;font:650 15px/1.1 Manrope,Arial,sans-serif;letter-spacing:-.03em;text-shadow:none}
+.hero .promo-top-title,.hero .promo-top-sub{display:block}
+.hero .promo-top-sub{font-size:12px;line-height:1.2;font-weight:500;letter-spacing:0;color:#736758;margin-top:3px}
+.hero .glass.promo-top a{align-self:flex-end;margin-top:6px;max-width:100%;display:block;padding:0;border:0;border-radius:0;background:none;color:#91643d;text-shadow:none;text-decoration:none;white-space:nowrap;font:650 10px/1.25 Manrope,Arial,sans-serif;text-align:right}
+.hero .glass.promo-top a:is(:hover,:focus-visible){background:none;color:#68431f;text-decoration:underline;text-underline-offset:3px}
+.hero .glass.promo-top a:focus-visible{outline:2px solid #a8753c;outline-offset:3px}
+@media(min-width:781px) and (max-width:1120px){.hero .glass.promo-top{width:218px;grid-template-columns:64px minmax(0,1fr);gap:9px;padding:8px}.hero .glass.promo-top img{width:64px;height:64px}.hero .glass.promo-top h2{font-size:14px}.hero .glass.promo-top a{font-size:9px}}
+@media(max-width:780px){
+ .hero .glass.promo-top{top:142px;bottom:auto;width:185px;grid-template-columns:53px minmax(0,1fr);gap:7px;padding:7px;border-radius:10px}
+ .hero .glass.promo-top img{width:53px;height:53px;border-radius:5px}
+ .hero .promo-top-copy{padding:1px 0}
+ .hero .glass.promo-top h2{font-size:13px}
+ .hero .promo-top-sub{font-size:10px;margin-top:2px}
+ .hero .glass.promo-top a{font-size:8.5px;margin-top:5px;line-height:1.2}
+ .hero .hero-cta{bottom:56px}
+ .hero h1{bottom:119px}
+}
+@media(max-width:360px){.hero .glass.promo-top{top:134px;max-width:calc(100% - 36px)}}
+/* The small text link remains the sole accessible link; the whole card is its hit area. */
+.hero .glass.promo-top a::after{content:"";position:absolute;inset:0;border-radius:13px}
+.hero .glass.promo-top:focus-within{outline:2px solid #d6a96a;outline-offset:3px}
+@media(max-width:780px){.hero .glass.promo-top{width:192px}.hero .glass.promo-top a{font-size:10px}}

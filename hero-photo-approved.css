@@ -1,0 +1,5 @@
+/* Approved landscape hero; crop focuses on the house on narrow screens. */
+.hero .hero-image img[src="img/magiclight-hero-approved.webp"]{object-position:center center}
+@media(max-width:780px){
+ .hero .hero-image img[src="img/magiclight-hero-approved.webp"]{object-position:100% center}
+}

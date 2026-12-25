@@ -1,0 +1,16 @@
+/* Approved wider desktop content; hero/header and portfolio are deliberately excluded. */
+@media(min-width:1100px){
+ :root{
+  --ml-content-inset:clamp(60px,4.2vw,80px);
+  --ml-content-width:min(calc(100% - var(--ml-content-inset) - var(--ml-content-inset)),1440px);
+  --ml-content-gutter:max(var(--ml-content-inset),calc((100% - 1440px)/2));
+  --ml-content-gutter-vw:max(var(--ml-content-inset),calc((100vw - 1440px)/2));
+ }
+ .fact-band, .footer.shell{padding-inline:min(var(--gutter),var(--ml-content-gutter))}
+ #prices{padding-inline:var(--ml-content-gutter)}
+ #prices .section-top{max-width:none}
+ #prices .ml-eyebrow{width:100%;left:auto;transform:none}
+ #details.cost-a .ca-inner,#process.steps-a{width:var(--ml-content-width)}
+ .quote-copy{padding-left:min(var(--gutter),var(--ml-content-gutter-vw))}
+ .quote-copy h2{max-width:620px}
+}

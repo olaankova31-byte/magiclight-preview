@@ -1,0 +1,26 @@
+/* Approved forest calculation hero. Live HTML text and CTA over a clean photographic background. */
+@font-face{font-family:"Bikham Calc";src:local("Bikham Cyr Script");font-style:normal;font-weight:400;font-display:swap}
+#calc.calc-forest{position:relative;isolation:isolate;width:100%;margin:0;display:grid;place-items:center;overflow:hidden;padding:38px 24px min(4vw,70px);min-height:480px;height:clamp(480px,33.333vw,682px);background:#071d17 url("img/calc-forest-approved.webp") center center/cover no-repeat;color:#fff;text-align:center;font:400 16px/1.53 Manrope,Arial,sans-serif}
+#calc.calc-forest::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse at center,rgba(5,15,12,.25) 0%,rgba(5,15,12,.12) 48%,transparent 80%);pointer-events:none}
+#calc.calc-forest .cf-content{width:min(920px,100%);margin:0 auto}
+#calc.calc-forest .cf-eyebrow{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:28px;margin:0 auto 25px;padding:6px 12px;border:1px solid #ffffff50;border-radius:999px;color:#f5f0e5;font:600 10px/1.3 Manrope,Arial,sans-serif;letter-spacing:.13em;text-transform:uppercase}
+#calc.calc-forest .cf-eyebrow span{color:#d8aa75}
+#calc.calc-forest .cf-eyebrow::before{content:"";width:6px;height:6px;flex:0 0 6px;border-radius:50%;background:#c9a477}
+#calc.calc-forest h2{margin:0;text-align:center;font:500 clamp(38px,3.8vw,72px)/1.07 Manrope,Arial,sans-serif;letter-spacing:-.045em;color:#fff;text-shadow:0 2px 12px #06120d55}
+#calc.calc-forest .cf-title{display:block}
+#calc.calc-forest .cf-script{display:block;font:400 clamp(88px,7vw,144px)/.93 "Bikham Calc","Bikham Cyr Script",cursive;letter-spacing:0;color:#f9f2df;margin:0 0 9px;padding:0 0 8px;white-space:nowrap;transform:rotate(-2deg);transform-origin:center}
+#calc.calc-forest p{margin:3px 0 0;color:#f2eee4;font:400 16px/1.45 Manrope,Arial,sans-serif;letter-spacing:-.01em}
+#calc.calc-forest .cf-cta{display:inline-flex;align-items:center;justify-content:center;gap:20px;min-height:47px;margin:20px 0 0;padding:12px 19px;border:1px solid #fff;border-radius:999px;color:#29231e;font:650 13px/1.25 Manrope,Arial,sans-serif;text-decoration:none;background-color:#fff;background-image:linear-gradient(90deg,#e9cfaa 0%,#e9cfaa 76%,transparent 100%);background-repeat:no-repeat;background-position:left center;background-size:0% 100%;transition:background-size .62s cubic-bezier(.22,.75,.22,1)}
+#calc.calc-forest .cf-cta:is(:hover,:focus-visible){background-size:135% 100%}
+#calc.calc-forest .cf-cta:focus-visible{outline:2px solid #e6c38b;outline-offset:3px}
+#calc.calc-forest .cf-cta span{font-size:17px;font-weight:500;line-height:1}
+@media(max-width:780px){
+ #calc.calc-forest{height:auto;min-height:520px;padding:48px 20px 52px;background-position:center}
+ #calc.calc-forest::before{background:rgba(5,15,12,.24)}
+ #calc.calc-forest .cf-eyebrow{margin-bottom:20px}
+ #calc.calc-forest h2{font-size:clamp(30px,8.5vw,41px);line-height:1.1;max-width:360px;margin:auto}
+ #calc.calc-forest .cf-script{font-size:86px;line-height:.91;margin:2px 0 9px;padding-bottom:5px}
+ #calc.calc-forest p{font-size:15px}
+ #calc.calc-forest .cf-cta{margin-top:19px;min-height:45px;padding:11px 17px}
+}
+@media(prefers-reduced-motion:reduce){#calc.calc-forest .cf-cta{transition:none}}

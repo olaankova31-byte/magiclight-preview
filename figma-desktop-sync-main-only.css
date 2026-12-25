@@ -1,0 +1,79 @@
+/* Main only — user's updated Figma desktop 1:5. */
+
+:root{--ml-figma-dark:#171717;--ml-figma-ink:#fff;--ml-figma-muted:rgba(255,255,255,.5)}
+html,body{background:var(--ml-figma-dark);color:var(--ml-figma-ink)}
+#prices{background:var(--ml-figma-dark);color:#fff}
+#prices .section-top .ml-eyebrow,#prices .section-top .ml-eyebrow>span:first-child{color:#eccf8b}
+#prices .section-top .ml-eyebrow::before{background:#eccf8b}
+#prices .section-head h2,#prices .price-catalogue .price-grid>.price-card:nth-of-type(n) .card-info h3,#prices .price-catalogue .price-grid>.price-card:nth-of-type(n) .card-bottom strong{color:#fff}
+#prices .price-catalogue .price-grid-note,#prices .price-catalogue .price-grid>.price-card:nth-of-type(n) .card-info p,#prices .price-catalogue .price-grid>.price-card:nth-of-type(n) .card-info p strong{color:var(--ml-figma-muted)}
+#prices .price-catalogue .price-footnote{color:#4b4b4b;text-align:center}
+#prices .price-catalogue .notice{background:#0f0f0f;color:#fff}
+#prices .price-catalogue .notice>span{background:#252525;color:#ad842c}
+#prices .price-catalogue .notice h3{color:#fff}
+#prices .price-catalogue .notice p{color:#4b4b4b}
+#details.cost-a.cost-a{border-radius:60px;overflow:hidden}
+#process.steps-a{background:transparent;color:#fff}
+#process.steps-a .a-process-intro,#process.steps-a .a-step-content p,#process.steps-a figcaption{color:var(--ml-figma-muted)}
+#process.steps-a .a-step-content p a{color:inherit;text-decoration-color:currentColor}
+#process.steps-a .a-step-content h3,#process.steps-a .a-section-head h2{color:#fff}
+#process.steps-a .a-btn{--ml-base:#252525;--ml-fill:#4d4840;--ml-ink:#fff;color:#fff;background-color:#252525;border:0;border-radius:999px}
+#process.steps-a .a-btn:is(:hover,:focus-visible){--ml-base:#252525;--ml-fill:#4d4840;--ml-ink:#fff;color:#fff;border:0}
+#process.steps-a .a-step-result-space{height:48px;width:100%;margin:12px auto 0}
+#contacts.footer-editorial{background:#2b2b2b;padding:0 0 89px;position:relative;overflow:visible}
+#contacts.footer-editorial .fe-panel{background:#171717;border-radius:60px;overflow:hidden;padding:54px 0 0}
+#contacts.footer-editorial .fe-panel .fe-wrap{padding-top:81px}
+#contacts.footer-editorial .fe-panel .fe-top{padding-bottom:0}
+#contacts.footer-editorial .fe-panel .fe-wordmark{margin:0 0 0}
+#contacts.footer-editorial .fe-panel .fe-wrap{padding-bottom:39px}
+#contacts.footer-editorial .fe-legal-wrap{background:#2b2b2b}
+#contacts.footer-editorial .fe-bottom{border-top:0}
+#calc.calc-forest{width:calc(100% - clamp(40px,6.93vw,114px));max-width:1532px;margin:0 auto;border-radius:60px;overflow:hidden;background-position:center;background-size:cover}
+#calc.calc-forest .cf-script{font-family:"Great Vibes","Bikham Calc",cursive;font-weight:400;font-size:105px;line-height:107.17px}
+#calc.calc-forest .ml-color-mark{background:#edd08c;color:#252525;border-radius:47px;padding:.1em .33em}
+@media(min-width:781px){
+ #works.tilda-combined-works{margin-top:17px}
+ #contacts.footer-editorial{margin-top:-43px;z-index:1}
+ #contacts.footer-editorial .fe-panel .fe-top{min-height:260px}
+ #contacts.footer-editorial .fe-panel .fe-wrap{padding-bottom:39px}
+ #calc.calc-forest{height:clamp(480px,33.333vw,682px)}
+ #calc.calc-forest .cf-content{transform:translateY(-3px)}
+}
+@media(max-width:780px){
+ #details.cost-a.cost-a,#contacts.footer-editorial .fe-panel{border-radius:30px}
+ #contacts.footer-editorial{padding-bottom:30px}
+ #contacts.footer-editorial .fe-panel{padding-top:24px}
+ #contacts.footer-editorial .fe-panel .fe-wrap{padding-top:40px;padding-bottom:24px}
+ #contacts.footer-editorial .fe-panel .fe-top{padding-bottom:42px}
+ #calc.calc-forest{width:calc(100% - 32px);border-radius:28px;min-height:480px}
+ #calc.calc-forest .cf-script{font-size:82px;line-height:1.04}
+ #process.steps-a .a-step-result-space{display:none}
+}
+
+/* Pixel QA corrections against actual Figma frame, avoiding inherited button/footer styles. */
+@font-face{font-family:"Great Vibes";src:url("fonts/GreatVibes-cyrillic.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"Great Vibes";src:url("fonts/GreatVibes-latin.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+#process.steps-a a.a-btn{--ml-base:#252525;--ml-fill:#4d4840;--ml-ink:#fff;background-color:#252525;color:#fff;border:0}
+#process.steps-a a.a-btn:is(:hover,:focus-visible){--ml-base:#252525;--ml-fill:#4d4840;--ml-ink:#fff;color:#fff;border:0}
+#process.steps-a .a-step:nth-child(3){border-bottom-color:#292929}
+#process.steps-a .a-step-result-space{height:36px}
+#process.steps-a .a-step:last-child .a-step-content p br{display:initial}
+#contacts.footer-editorial{border:0;background:linear-gradient(to bottom,#2b2b2b 0 calc(100% - 89px),#171717 calc(100% - 89px) 100%)}
+#contacts.footer-editorial .fe-panel{container-type:inline-size}
+#contacts.footer-editorial #calc.calc-forest h2{margin:0;text-transform:none;text-align:center;font:500 clamp(38px,3.8vw,72px)/1.07 Manrope,Arial,sans-serif;letter-spacing:-.045em;color:#fff}
+#contacts.footer-editorial #calc.calc-forest .cf-script{font:400 105px/107.169px "Great Vibes","Bikham Calc",cursive;letter-spacing:0;text-transform:none}
+@media(min-width:781px){
+ #contacts.footer-editorial{margin-top:-41px}
+ #contacts.footer-editorial #calc.calc-forest{height:clamp(480px,33.333cqw,682px);padding:80px 24px 0;align-items:start}
+ #contacts.footer-editorial #calc.calc-forest .cf-content{transform:none}
+ #contacts.footer-editorial #calc.calc-forest h2{font-size:clamp(38px,3.8cqw,72px)}
+ #contacts.footer-editorial #calc.calc-forest .cf-eyebrow{margin-bottom:25px}
+}
+@media(max-width:780px){
+ #contacts.footer-editorial{background:#2b2b2b}
+ #contacts.footer-editorial #calc.calc-forest h2{font-size:clamp(30px,8.5vw,41px);line-height:1.1;max-width:360px;margin:auto}
+ #contacts.footer-editorial #calc.calc-forest .cf-script{font-size:82px;line-height:1.04}
+}
+
+/* Footer end: finish on the lighter graphite legal bar, without the blank dark tail. */
+#contacts.footer-editorial{background:#2b2b2b;padding-bottom:15px;margin-bottom:0}

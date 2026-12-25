@@ -1,0 +1,73 @@
+/* Main only: approved catalogue composition. All rules are scoped to #prices. */
+#prices .section-top{margin:0 auto 54px;max-width:none}
+#prices .section-top .ml-eyebrow{justify-content:center;text-align:center;width:100%;left:auto;transform:none;margin:0 0 42px;color:#292929}
+#prices .section-top .ml-eyebrow>span:first-child{color:#87631e}
+#prices .section-head h2{max-width:760px;margin:auto;text-align:center;font-size:var(--ml-h2-size,clamp(29px,3.2vw,44px));font-weight:600;line-height:1.12;letter-spacing:-.043em;color:#252525;text-transform:none;text-wrap:balance}
+#prices .price-catalogue{width:100%;max-width:1440px;margin:0 auto}
+#prices .price-catalogue .price-grid{display:grid;grid-template-rows:auto;align-items:start;gap:clamp(20px,2.4vw,36px);margin:0;padding:0}
+#prices .price-catalogue .price-top-grid{grid-template-columns:minmax(0,1.12fr) minmax(0,1.02fr) minmax(0,.75fr);padding-bottom:40px;border-bottom:1px solid #d8d8d8}
+#prices .price-catalogue .price-bottom-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,.79fr);margin-top:42px;padding-bottom:38px;border-bottom:1px solid #d8d8d8}
+#prices .price-catalogue .price-grid-note{grid-column:3;grid-row:1;align-self:start;margin:0;padding:0;max-width:28ch;color:#4b4b4b;font:400 clamp(14px,1.24vw,17px)/1.44 Manrope,Arial,sans-serif;letter-spacing:-.018em}
+#prices .price-catalogue .price-grid>.price-card:nth-of-type(n){grid-column:auto;grid-row:auto;display:flex;flex-direction:column;align-items:stretch;align-self:start;min-width:0;width:100%;padding:0;gap:0;background:transparent;border:0;border-radius:0}
+#prices .price-catalogue .price-top-grid>.price-card:nth-of-type(1){grid-column:1;grid-row:1}
+#prices .price-catalogue .price-top-grid>.price-card:nth-of-type(2){grid-column:2;grid-row:1}
+#prices .price-catalogue .price-grid>.price-card:nth-of-type(n) .card-photo{width:100%;min-width:0;max-height:none;overflow:hidden;border:0;border-radius:9px;background:#e6e5e3;position:relative}
+#prices .price-catalogue .price-grid>.price-card:nth-of-type(n) .card-photo>img:first-child{display:block;width:100%;height:100%;object-fit:cover;object-position:center;filter:none;border-radius:0}
+#prices .price-catalogue .price-top-grid>.price-card:nth-of-type(1) .card-photo{aspect-ratio:315 / 184}
+#prices .price-catalogue .price-top-grid>.price-card:nth-of-type(2) .card-photo{aspect-ratio:288 / 309}
+#prices .price-catalogue .price-bottom-grid>.price-card:nth-of-type(1) .card-photo{aspect-ratio:291 / 212}
+#prices .price-catalogue .price-bottom-grid>.price-card:nth-of-type(2) .card-photo{aspect-ratio:292 / 389}
+#prices .price-catalogue .price-bottom-grid>.price-card:nth-of-type(3) .card-photo{aspect-ratio:230 / 145}
+#prices .price-catalogue .price-grid>.price-card:nth-of-type(n) .card-info{padding:14px 0 0;gap:7px;display:flex;flex-direction:column;align-items:stretch;flex:0}
+#prices .price-catalogue .price-grid>.price-card:nth-of-type(n) .card-info h3{margin:0;color:#252525;font:650 clamp(20px,1.6vw,24px)/1.22 Manrope,Arial,sans-serif;letter-spacing:-.04em}
+#prices .price-catalogue .price-grid>.price-card:nth-of-type(n) .card-info p{max-width:none;color:#4d4d4d;font-size:clamp(14px,1.18vw,16px);line-height:1.45;margin:0;font-weight:400}
+#prices .price-catalogue .price-grid>.price-card:nth-of-type(n) .card-bottom{margin:14px 0 0;padding:0;display:flex;justify-content:space-between;align-items:center;gap:12px;border:0;flex-wrap:wrap}
+#prices .price-catalogue .price-grid>.price-card:nth-of-type(n) .card-bottom strong{color:#252525;font:650 clamp(20px,1.85vw,26px)/1.18 Manrope,Arial,sans-serif;letter-spacing:-.04em}
+#prices .price-catalogue .price-grid>.price-card:nth-of-type(n) .card-bottom a.btn{--ml-base:#252525;--ml-fill:#4d4840;--ml-ink:#fff;border:0;border-radius:999px;min-height:44px;font:650 13px/1.2 Manrope,Arial,sans-serif;padding:13px 20px;gap:16px}
+#prices .price-catalogue .price-top-grid>.price-card:nth-of-type(1){border-bottom:1px solid #d8d8d8;padding-bottom:23px}
+#prices .price-catalogue .price-bottom-grid>.price-card:nth-of-type(n) .card-bottom{flex-direction:column;align-items:flex-start;gap:11px;margin-top:12px}
+#prices .price-catalogue .price-bottom-grid>.price-card.price-card--figures{display:grid;grid-template-columns:1fr;grid-template-rows:auto auto auto auto;gap:12px}
+#prices .price-catalogue .price-bottom-grid>.price-card.price-card--figures .card-info{display:contents}
+#prices .price-catalogue .price-bottom-grid>.price-card.price-card--figures h3{grid-row:1;font-size:clamp(21px,1.85vw,26px)}
+#prices .price-catalogue .price-bottom-grid>.price-card.price-card--figures p{grid-row:2;font-size:clamp(14px,1.3vw,18px);max-width:26ch}
+#prices .price-catalogue .price-bottom-grid>.price-card.price-card--figures .card-photo{grid-row:3}
+#prices .price-catalogue .price-bottom-grid>.price-card.price-card--figures .card-bottom{grid-row:4;width:100%;gap:15px;margin-top:14px}
+#prices .price-catalogue .price-bottom-grid>.price-card.price-card--figures .card-bottom a.btn{width:100%;justify-content:center}
+#prices .price-catalogue .card-photo .lamp-sample{width:56px;height:58px;right:10px;bottom:10px;object-fit:cover;border-radius:7px;border:1px solid #ffffff85}
+#prices .price-catalogue .price-bottom-grid .lamp-sample{display:none}
+#prices .price-catalogue .price-footnote{font:400 15px/1.5 Manrope,Arial,sans-serif;letter-spacing:-.01em;color:#4b4b4b;margin:24px 0 31px}
+#prices .price-catalogue .notice{display:grid;grid-template-columns:49px minmax(0,1fr);align-items:start;gap:18px;border:0;border-radius:18px;background:#f8f7f5;padding:25px 28px;margin:0;color:#252525}
+#prices .price-catalogue .notice>span{display:grid;place-items:center;width:49px;height:49px;border-radius:50%;background:#faf0d8;color:#ad842c;font:400 24px/1 Manrope,Arial,sans-serif}
+#prices .price-catalogue .notice h3{font:650 clamp(19px,1.7vw,23px)/1.25 Manrope,Arial,sans-serif;letter-spacing:-.03em;margin:0 0 5px}
+#prices .price-catalogue .notice p{font:400 15px/1.5 Manrope,Arial,sans-serif;max-width:none;color:#4b4b4b;margin:0}
+@media(min-width:781px) and (max-width:1099px){
+ #prices .price-catalogue .price-top-grid{grid-template-columns:minmax(0,1.12fr) minmax(0,1.02fr) minmax(0,.75fr);gap:20px}
+ #prices .price-catalogue .price-bottom-grid{gap:20px}
+ #prices .price-catalogue .price-grid>.price-card:nth-of-type(n) .card-bottom{gap:10px}
+ #prices .price-catalogue .price-grid>.price-card:nth-of-type(n) .card-bottom strong{font-size:20px}
+}
+@media(max-width:780px){
+ #prices .section-top{margin-bottom:28px}
+ #prices .section-top .ml-eyebrow{margin-bottom:25px}
+ #prices .section-head h2{font-size:30px}
+ #prices .price-catalogue .price-grid{grid-template-columns:1fr;gap:26px}
+ #prices .price-catalogue .price-grid-note{grid-column:1;grid-row:1;max-width:44ch;text-align:center;justify-self:center}
+ #prices .price-catalogue .price-top-grid>.price-card:nth-of-type(1),#prices .price-catalogue .price-top-grid>.price-card:nth-of-type(2){grid-column:1;grid-row:auto}
+ #prices .price-catalogue .price-top-grid{padding-bottom:28px}
+ #prices .price-catalogue .price-bottom-grid{margin-top:28px;padding-bottom:28px}
+ #prices .price-catalogue .price-grid>.price-card:nth-of-type(n) .card-photo{aspect-ratio:1.62;border-radius:9px}
+ #prices .price-catalogue .price-top-grid>.price-card:nth-of-type(2) .card-photo{aspect-ratio:1.12}
+ #prices .price-catalogue .price-bottom-grid>.price-card:nth-of-type(2) .card-photo{aspect-ratio:1}
+ #prices .price-catalogue .price-grid>.price-card:nth-of-type(n) .card-info{padding:12px 0 0}
+ #prices .price-catalogue .price-grid>.price-card:nth-of-type(n) .card-bottom{margin-top:10px;gap:12px}
+ #prices .price-catalogue .price-grid>.price-card:nth-of-type(n) .card-bottom strong{font-size:22px}
+ #prices .price-catalogue .price-grid>.price-card:nth-of-type(n) .card-info h3{font-size:21px}
+ #prices .price-catalogue .price-grid>.price-card:nth-of-type(n) .card-bottom a.btn{min-height:43px}
+ #prices .price-catalogue .price-bottom-grid>.price-card:nth-of-type(n) .card-bottom{flex-direction:row;align-items:center}
+ #prices .price-catalogue .price-bottom-grid>.price-card.price-card--figures .card-bottom{flex-direction:column;align-items:flex-start}
+ #prices .price-catalogue .price-footnote{font-size:14px;margin:20px 0 24px}
+ #prices .price-catalogue .notice{grid-template-columns:37px minmax(0,1fr);gap:12px;padding:17px 15px;border-radius:13px}
+ #prices .price-catalogue .notice>span{width:37px;height:37px;font-size:20px}
+ #prices .price-catalogue .notice h3{font-size:18px}
+ #prices .price-catalogue .notice p{font-size:13px}
+}

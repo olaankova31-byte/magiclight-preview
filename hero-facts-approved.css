@@ -1,0 +1,17 @@
+/* Approved benefits moved into the first screen; separate band removed. */
+.hero .hero-facts{position:absolute;z-index:3;right:var(--gutter);bottom:50px;display:flex;align-items:center;justify-content:flex-end;gap:19px;color:#fff;padding:0;margin:0}
+.hero .hero-facts span{display:inline-flex;align-items:center;justify-content:center;white-space:nowrap;min-height:46px;padding:12px 19px;border:1px solid rgba(255,255,255,.13);border-radius:999px;background:rgba(110,126,150,.36);backdrop-filter:blur(9px);font:500 clamp(15px,1vw,17px)/1.2 Manrope,Arial,sans-serif;letter-spacing:-.02em;color:#fff;text-align:center;box-shadow:0 6px 20px #07102118}
+@media(min-width:781px) and (max-width:1120px){
+ .hero .hero-facts{gap:9px}
+ .hero .hero-facts span{font-size:12px;min-height:40px;padding:9px 13px}
+}
+@media(max-width:780px){
+ .hero .hero-facts{left:var(--gutter);right:var(--gutter);bottom:19px;display:flex;justify-content:flex-start;align-items:center;flex-wrap:wrap;gap:7px}
+ .hero .hero-facts span{min-height:30px;font-size:12px;padding:7px 11px;letter-spacing:-.01em}
+ .hero .hero-cta{bottom:111px}
+ .hero h1{bottom:174px}
+}
+@media(max-width:350px){
+ .hero .hero-facts{gap:6px}
+ .hero .hero-facts span{font-size:11px;padding:7px 9px}
+}

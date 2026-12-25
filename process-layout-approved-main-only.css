@@ -1,0 +1,27 @@
+/* Main only: centered section heading, original steps untouched. */
+#process.steps-a .a-section-top .ml-eyebrow{justify-content:center;text-align:center}
+#process.steps-a .a-section-head{display:flex;flex-direction:column;align-items:center;text-align:center;gap:22px;padding:42px 0 42px}
+#process.steps-a .a-section-head h2{max-width:570px;text-align:center;text-wrap:balance;margin:0 auto}
+#process.steps-a .a-section-head .a-process-intro{max-width:58ch;text-align:center;margin:0 auto}
+@media(max-width:780px){
+ #process.steps-a .a-section-head{gap:17px;padding:28px 0 29px}
+ #process.steps-a .a-section-head h2{max-width:100%;font-size:var(--ml-h2-size)}
+ #process.steps-a .a-section-head .a-process-intro{max-width:100%;font-size:14px}
+}
+
+/* Separate desktop process study; preserve original content and order. */
+@media(min-width:781px){
+ #process.steps-a .a-steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 40px}
+ #process.steps-a .a-step{grid-template-columns:65px minmax(0,1fr);gap:18px;padding:31px 0 34px;border-bottom:1px solid #d8d8d8}
+ #process.steps-a .a-step:nth-child(3),#process.steps-a .a-step:nth-child(6),#process.steps-a .a-step:nth-child(7){grid-column:1/-1}
+ #process.steps-a .a-step:nth-child(3),#process.steps-a .a-step:nth-child(6){padding-top:32px;padding-bottom:38px}
+ #process.steps-a .a-step:nth-child(3) .a-step-content,#process.steps-a .a-step:nth-child(6) .a-step-content{display:contents}
+ #process.steps-a .a-step:nth-child(3) h3,#process.steps-a .a-step:nth-child(6) h3{grid-column:2}
+ #process.steps-a .a-step:nth-child(3) .a-step-num,#process.steps-a .a-step:nth-child(6) .a-step-num{grid-column:1;grid-row:1}
+ #process.steps-a .a-step:nth-child(3) .a-photo-row,#process.steps-a .a-step:nth-child(6) .a-photo-row{grid-column:1/-1;margin:7px 0 0;gap:20px}
+ #process.steps-a .a-step:nth-child(7){display:flex;flex-direction:column;align-items:center;text-align:center;padding:44px 0 46px;gap:16px}
+ #process.steps-a .a-step:nth-child(7) .a-step-num{align-self:center}
+ #process.steps-a .a-step:nth-child(7) .a-step-content{display:flex;flex-direction:column;align-items:center}
+ #process.steps-a .a-step:nth-child(7) .a-step-content p{margin:12px auto 0;text-align:center}
+ #process.steps-a .a-step:nth-child(7) .a-step-result{font-size:clamp(22px,2.2vw,30px);line-height:1.2;font-weight:550;letter-spacing:-.03em}
+}

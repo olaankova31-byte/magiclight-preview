@@ -1,0 +1,14 @@
+
+/* Exact existing winter photograph, composition only. */
+.hero-stage{height:min(91svh,930px);min-height:720px;background:#102047}
+.hero-image img{object-position:center 31%;filter:none}
+.hero-overlay{background:linear-gradient(180deg,#07152daa 0%,#091a3a20 23%,transparent 55%,#0a142877 100%),radial-gradient(ellipse at 0 90%,#071020a5 0%,transparent 50%)}
+.hero h1{text-shadow:0 2px 12px #061026b0}.hero-brandline{border-bottom-color:#ffffff46}
+@media(min-width:781px) and (max-height:740px){.hero-stage{min-height:690px}}
+@media(max-width:780px){
+.hero-stage{height:max(690px,86svh);min-height:0;background:#0d1b3c}.hero-image{background:linear-gradient(#142754,#0b1630);inset:0;display:block;position:absolute}.hero-image img{height:auto;max-height:none;object-fit:contain;position:absolute;top:75px;left:0;right:0;width:100%;object-position:center}
+.hero-overlay{background:linear-gradient(180deg,#08162d8c 0%,#08162d00 25%,#08162d00 61%,#08162d66 74%,#0b172b 92%)}
+.hero h1{bottom:119px}.hero-cta{bottom:56px}
+}
+@media(max-width:780px){.hero-image img{height:calc(100vw * .99);object-fit:cover;object-position:center 12%;mask-image:linear-gradient(to bottom,#000 0%,#000 82%,transparent 100%)}.hero-overlay{background:linear-gradient(180deg,#08162d8c 0%,#08162d00 28%,#08162d00 56%,#0b172b00 65%,#0b172b 92%)}}
+.glass a,.glass h2{text-shadow:0 1px 5px #071225}

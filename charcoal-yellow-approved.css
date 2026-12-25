@@ -1,0 +1,54 @@
+/* Unified neutral charcoal + muted light yellow palette; approved compositions preserved. */
+:root{--ml-charcoal:#292929;--ml-dark:#232323;--ml-yellow:#f1d18b;--ml-yellow-deep:#87631e;--gold:#f1d18b;--paper:#fff;--ink:#252525;--dark:#292929;--muted:#626262;--line:#d8d8d8;--sand:#f1d18b}
+body{background:#fff;color:#252525}
+#prices{background:#fff}
+#prices .price-grid>.price-card:nth-of-type(n){border-bottom-color:#d8d8d8}
+#prices .price-grid-note,#prices .price-grid>.price-card:nth-of-type(n) .card-info p{color:#626262}
+#prices .price-grid>.price-card:nth-of-type(n) .card-info h3,#prices .price-grid>.price-card:nth-of-type(n) .card-bottom strong{color:#252525}
+#prices .notice{border-color:#d8d8d8;color:#252525}
+#prices .notice>span{color:#87631e}
+#process.steps-a{background:#fff;color:#252525}
+#process.steps-a .a-steps,#process.steps-a .a-step:last-child{border-color:#292929}
+#process.steps-a .a-step{border-bottom-color:#d8d8d8}
+#process.steps-a .a-step:last-child{border-bottom-color:#292929}
+#process.steps-a .a-step-num{color:#87631e;border-color:#d1b879}
+#process.steps-a .a-step-content p,#process.steps-a figcaption{color:#626262}
+#process.steps-a .a-step-result em{color:#87631e}
+#process.steps-a .a-btn{--ml-base:transparent;--ml-fill:#f1d18b;--ml-ink:#252525;border-color:#bca16b;color:#252525}
+#process.steps-a .a-btn:is(:hover,:focus-visible){--ml-base:transparent;--ml-fill:#f1d18b;--ml-ink:#252525;border-color:#bca16b;color:#252525}
+#details.cost-a.cost-a{background:#292929;color:#fff}
+#details.cost-a.cost-a h2,#details.cost-a.cost-a h3,#details.cost-a.cost-a .ca-col p,#details.cost-a.cost-a .ca-extra strong{color:#fff}
+#details.cost-a.cost-a .ca-photo{background:#383838}
+#details.cost-a.cost-a .ca-photo::after{background:linear-gradient(225deg,#22222235,transparent 58%)}
+#details.cost-a.cost-a .ca-number,#details.cost-a.cost-a .ca-eyebrow span{color:#f1d18b}
+#details.cost-a.cost-a .ca-eyebrow::before{background:#f1d18b}
+#details.cost-a.cost-a .ca-eyebrow,#details.cost-a.cost-a .ca-extra{color:#e2e2e2}
+#details.cost-a.cost-a .ca-content{border-bottom-color:#ffffff38}
+#prices .ml-eyebrow,#process.steps-a .ml-eyebrow{color:#646464;border-bottom-color:#d8d8d8}
+#prices .ml-eyebrow::before,#process.steps-a .ml-eyebrow::before{background:#b88c35}
+#prices .ml-eyebrow>span:first-child,#process.steps-a .ml-eyebrow>span:first-child{color:#87631e}
+#works.tilda-combined-works{background:#2b2b2b}
+body a.btn.btn,body .card-bottom a.btn{--ml-base:#252525;--ml-fill:#4d4840;--ml-ink:#fff}
+body .hero-cta a.btn,body .header a.call{--ml-base:#fff;--ml-fill:#f1d18b;--ml-ink:#252525}
+body .hero-cta a.btn:is(:hover,:focus-visible){border-color:#f1d18b}
+body .header a.call:is(:hover,:focus-visible){border-color:#f1d18b}
+body a.btn:focus-visible,body .header a.call:focus-visible,#process.steps-a a.a-btn:focus-visible{outline-color:#b28a38}
+.hero .glass.promo-top a{color:#87631e}
+.hero .glass.promo-top a:is(:hover,:focus-visible){color:#684b16}
+.hero .hero-facts span{background:rgba(95,95,95,.36)}
+.header nav a:hover,.header .call:hover{color:#f1d18b}
+#calc.calc-forest{background-color:#191919}
+#calc.calc-forest .cf-eyebrow span,#contacts.footer-pine .ft-eyebrow span{color:#f1d18b}
+#calc.calc-forest .cf-eyebrow::before,#contacts.footer-pine .ft-eyebrow::before{background:#f1d18b}
+#calc.calc-forest .cf-script{color:#f1d18b}
+#calc.calc-forest .cf-cta,#contacts.footer-pine .ft-cta{color:#252525;background-image:linear-gradient(90deg,#f1d18b 0%,#f1d18b 76%,transparent 100%)}
+#calc.calc-forest .cf-cta:focus-visible,#contacts.footer-pine a:focus-visible,#contacts.footer-pine button:focus-visible{outline-color:#f1d18b}
+#contacts.footer-pine{background-color:#191919}
+#contacts.footer-pine .ft-social:hover{border-color:#f1d18b}
+#prices .ml-color-mark,#calc.calc-forest .ml-color-mark{display:inline;box-decoration-break:clone;-webkit-box-decoration-break:clone;background:#f1d18b;color:#252525;border-radius:4px;padding:.03em .15em;font-weight:inherit;white-space:nowrap;text-shadow:none}
+#calc.calc-forest .ml-color-mark{padding:.1em .33em;border-radius:3px}
+.modal.privacy-modal{background:#252525;border-color:#666;color:#f6f6f6}
+.modal.privacy-modal h3{color:#f1d18b}
+.modal.privacy-modal p{color:#e5e5e5}
+.modal.privacy-modal .modal-close{background:#292929;border-color:#777;color:#fff}
+@media(max-width:780px){body .header a.call{--ml-base:transparent;--ml-fill:#ffffff26;--ml-ink:#fff}}

@@ -1,0 +1,32 @@
+/* Main only: align the first screen to the approved desktop content grid. */
+@media(min-width:1100px){
+ #top.header,.hero.shell{--gutter:var(--ml-content-gutter)}
+}
+@media(min-width:1121px){
+ #top.header{height:80px;grid-template-columns:1fr 132px 1fr}
+ #top.header .brand{width:118px;max-width:118px}
+ #top.header .brand img{max-height:62px}
+ #top.header nav{font-size:13px;gap:clamp(12px,1.5vw,25px)}
+ #top.header .phone{font-size:15px}
+ #top.header .call{font-size:13px;padding:10px 13px}
+}
+@media(min-width:900px) and (max-width:1120px){
+ #top.header .brand{width:113px;max-width:113px}
+ #top.header .brand img{max-height:60px}
+ #top.header{grid-template-columns:1fr 113px 1fr;gap:8px}
+ #top.header nav{font-size:11px;gap:11px}
+ #top.header .phone{font-size:12px}
+ #top.header .call{font-size:11px}
+}
+@media(max-width:780px){
+ #top.header{grid-template-columns:94px minmax(0,1fr) 36px}
+ #top.header .brand{width:94px;max-width:94px}
+ #top.header .brand img{max-height:52px}
+ #top.header .phone{font-size:13px}
+ #top.header .call{font-size:11px}
+ #top.header nav{font-size:15px}
+}
+@media(max-width:360px){
+ #top.header{grid-template-columns:88px minmax(0,1fr) 34px}
+ #top.header .brand{width:88px;max-width:88px}
+}
