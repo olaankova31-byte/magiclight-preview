@@ -1,0 +1,42 @@
+
+/* User-approved Figma Page 2 (13:3): hero and compact footer, 28 Dec 2026. */
+.hero.hero-figma-v2 .hero-copy{position:absolute;inset:0;width:100%;margin:0;padding:0;min-height:0;display:block}
+.hero.hero-figma-v2 h1{position:absolute;top:17.67%;left:var(--gutter);right:auto;bottom:auto;width:49.57%;max-width:816px;font:500 min(4.556vw,9.2svh,75px)/1 Manrope,Arial,sans-serif;letter-spacing:-.0196em;text-wrap:initial;text-shadow:0 1px 8px #0610266b;color:white;margin:0}
+.hero.hero-figma-v2 .hero-cta{position:absolute;top:60.85%;left:var(--gutter);bottom:auto;margin:0}
+.hero.hero-figma-v2 .hero-cta .btn{min-height:43px;padding:11px 16px;gap:23px;font-size:13px}
+.hero.hero-figma-v2 .glass.promo-top{top:auto;bottom:49.5px;left:var(--gutter);right:auto;background:#faf8f31a;color:#fff;border-color:#fff9}
+.hero.hero-figma-v2 .glass.promo-top h2{color:#fff;font-size:18px;line-height:16.5px;letter-spacing:-.025em}
+.hero.hero-figma-v2 .promo-top-sub{color:#fff9;font-size:12px;line-height:1.2;margin-top:5px}
+.hero.hero-figma-v2 .glass.promo-top a{color:#fff}
+.hero.hero-figma-v2 .glass.promo-top a:is(:hover,:focus-visible){color:#f1d18b}
+.hero.hero-figma-v2 .hero-handwritten{position:absolute;z-index:4;color:#f1d18b;font:400 clamp(18px,1.52vw,25px)/.93 "Great Vibes",cursive;text-align:center;width:clamp(210px,18.63vw,306.66px);margin:0;pointer-events:none}
+.hero.hero-figma-v2 .hero-handwritten span{display:block}
+.hero.hero-figma-v2 .hero-note-promo{left:calc(var(--gutter) + 267px);bottom:76px;transform:rotate(-4.66deg)}
+.hero.hero-figma-v2 .hero-note-house{left:70.57%;top:25.89%;transform:rotate(6.64deg)}
+#contacts.footer-editorial .fe-panel .fe-top{min-height:260px}
+#contacts.footer-editorial .fe-panel .fe-wrap{padding-bottom:0}
+#contacts.footer-editorial .fe-intro{position:relative;padding-top:71.75px}
+#contacts.footer-editorial .fe-intro .fe-logo{position:absolute;left:-13px;top:-15px;width:118px;height:62px;display:block}
+#contacts.footer-editorial .fe-intro .fe-logo img{display:block;width:118px;height:62px;object-fit:contain}
+@media(min-width:781px) and (max-width:1120px){
+ .hero.hero-figma-v2 .hero-note-promo{left:calc(var(--gutter) + 235px);bottom:67px}
+ .hero.hero-figma-v2 .hero-note-house{left:70%;width:26%;font-size:clamp(16px,1.7vw,21px)}
+ .hero.hero-figma-v2 .glass.promo-top h2{font-size:16px}
+}
+@media(min-width:781px) and (max-width:930px){
+ .hero.hero-figma-v2 .hero-note-promo{bottom:155px;left:var(--gutter)}
+}
+@media(max-width:780px){
+ .hero.hero-figma-v2 .hero-stage{height:max(770px,100dvh)}
+ .hero.hero-figma-v2 h1{top:auto;bottom:270px;left:var(--gutter);right:var(--gutter);max-width:100%;width:auto;font-size:clamp(29px,7vw,50px);line-height:1.05;letter-spacing:-.035em;text-shadow:0 1px 10px #061026a0}
+ .hero.hero-figma-v2 .hero-cta{top:auto;bottom:205px}
+ .hero.hero-figma-v2 .glass.promo-top{top:auto;bottom:100px;left:var(--gutter);right:auto;margin:0;max-width:52%;width:192px}
+ .hero.hero-figma-v2 .glass.promo-top h2{font-size:14px;line-height:1.1}
+ .hero.hero-figma-v2 .promo-top-sub{font-size:10px;margin-top:3px}
+ .hero.hero-figma-v2 .hero-handwritten{font-size:clamp(16px,4.2vw,21px);line-height:1}
+ .hero.hero-figma-v2 .hero-note-house{top:95px;left:auto;right:var(--gutter);width:45%;text-shadow:0 1px 5px #061026}
+ .hero.hero-figma-v2 .hero-note-promo{left:auto;right:var(--gutter);bottom:109px;width:40%;transform:rotate(-4.66deg)}
+ #contacts.footer-editorial .fe-panel .fe-wrap{padding-bottom:24px}
+ #contacts.footer-editorial .fe-intro{padding-top:72px}
+ #contacts.footer-editorial .fe-intro .fe-logo{left:0;top:0}
+}
